@@ -2,7 +2,8 @@
 .env
 
 # data and environment state (downloaded / generated; see README)
-memes/
+# (anchored to the repo root so the website's docs/static/img/memes/ is still published)
+/memes/
 generated_pages/
 memeeconomy_tasks.json
 env_patch/
