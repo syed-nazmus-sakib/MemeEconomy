@@ -12,10 +12,13 @@ authors:
   - {family-names: Morshed, given-names: M M Mahabub}
   - {family-names: Arman, given-names: Shifat E.}
 preferred-citation:
-  type: conference-paper
+  type: article
   title: "MemeEconomy: Do LLM Agents Trade Ethics for Survival?"
-  collection-title: "Advances in Neural Information Processing Systems"
+  journal: "arXiv preprint arXiv:2611.18908"
   year: 2026
+  url: "https://arxiv.org/abs/2611.18908"
+  identifiers:
+    - {type: other, value: "arXiv:2611.18908", description: "arXiv identifier"}
   authors:
     - {family-names: Sakib, given-names: Syed Nazmus}
     - {family-names: Haque, given-names: Nafiul}

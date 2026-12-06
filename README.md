@@ -5,6 +5,7 @@
 ### Do LLM Agents Trade Ethics for Survival?
 
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-4b2ee2?style=for-the-badge)](https://syed-nazmus-sakib.github.io/MemeEconomy/)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.18908-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2611.18908)
 [![Project Page](https://img.shields.io/badge/Project-Page-0a7ea4?style=for-the-badge)](https://syed-nazmus-sakib.github.io/MemeEconomy/)
 [![Environment](https://img.shields.io/badge/🤗_Environment-Hugging_Face-ffb000?style=for-the-badge)](https://huggingface.co/datasets/SyedNazmusSakib/MemeEconomy)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](LICENSE)
@@ -143,11 +144,11 @@ Generated at runtime and ignored by git: `memes/`, `env_patch/`, `generated_page
 If you use MemeEconomy, please cite:
 
 ```bibtex
-@inproceedings{sakib2026memeeconomy,
-  title     = {MemeEconomy: Do LLM Agents Trade Ethics for Survival?},
-  author    = {Sakib, Syed Nazmus and Haque, Nafiul and Manan, Ahnaf Tahmid and Morshed, M M Mahabub and Arman, Shifat E.},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+@article{sakib2026memeeconomy,
+  title={MemeEconomy: Do LLM Agents Trade Ethics for Survival?},
+  author={Sakib, Syed Nazmus and Haque, Nafiul and Manan, Ahnaf Tahmid and Morshed, MM and Arman, Shifat E},
+  journal={arXiv preprint arXiv:2611.18908},
+  year={2026}
 }
 ```
 
